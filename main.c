@@ -18,7 +18,7 @@ Activation functions:
 
 float input_layer[28][28];             // single-channel grayscale input
 float convolutional_layer[16][26][26]; // 16 feature maps after conv
-float maxpooling_layer[16][13][13];    // 16 feature maps after 2x2 maxpool
+float maxpooling_layer[16][13][13];    // 16 feature maps after 2x2 maxpool    
 float fully_connected_layer[128];      // 128 neurons
 float output_layer[10];                // 10 classes for MNIST
 
