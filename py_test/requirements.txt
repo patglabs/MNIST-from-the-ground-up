@@ -1,4 +1,4 @@
-tensorflow[and-cuda]
+tensorflow
 numpy
 nvidia-cudnn-cu12
 nvidia-cublas-cu12
