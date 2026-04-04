@@ -10,7 +10,7 @@ import numpy as np
 
 # Optional: force CPU (remove this if you want GPU)
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
+#os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 
 # Load the trained model
 model = keras.models.load_model('mnist_model.h5')

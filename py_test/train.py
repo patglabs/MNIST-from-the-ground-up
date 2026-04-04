@@ -21,7 +21,7 @@ import numpy as np
 # Build a simple neural network model according to the architecture described above
 
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] = "-1"  # force CPU only
+#os.environ["CUDA_VISIBLE_DEVICES"] = "-1"  # force CPU only
 
 
 
